@@ -50,5 +50,5 @@ The Excel workbook contains the dataset, PivotTables, calculations, charts, and 
 Future versions of this project could use Python, Pandas, Matplotlib, and machine learning to perform deeper statistical analysis and build a model for predicting home prices.
 
 ## 👤 Author
-**Azeen Uddin**  
+**Huzaifa uddin**  
 Data Science Student | University of Georgia
