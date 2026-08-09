@@ -1,37 +1,53 @@
 # 🏠 King County Housing Data Analysis
 
 ## 📌 Project Overview
-This project analyzes King County housing data using Microsoft Excel to explore home prices, property characteristics, and housing market trends.
-
-The goal of this project is to practice data cleaning, exploratory data analysis, and visualization while identifying patterns that may influence housing prices.
+This project analyzes King County housing sales data using Microsoft Excel. The goal was to explore the dataset, identify patterns in home prices, and examine how housing characteristics such as bedrooms, bathrooms, ZIP code, and living space relate to property values.
 
 ## 🛠️ Tools & Skills
 - Microsoft Excel
-- Data Cleaning
-- Data Analysis
+- Data Cleaning & Organization
+- PivotTables
 - Excel Formulas & Functions
-- Pivot Tables
-- Charts & Data Visualization
 - Exploratory Data Analysis (EDA)
+- Data Visualization
+- Scatter Plots
+- Trend Analysis
 
-## 📊 Analysis
-The dataset includes housing information such as:
-- Home prices
-- Bedrooms and bathrooms
-- Living space
-- Property condition
-- Location
-- Other housing characteristics
+## 📊 Analysis Performed
 
-The Excel workbook was organized and analyzed to better understand relationships between these variables and housing prices.
+### Bedroom Analysis
+Analyzed average home prices across different bedroom counts using PivotTables and charts to examine how the number of bedrooms relates to property value.
+
+### Bedroom vs. Bathroom Analysis
+Created a scatter plot to explore the relationship between the number of bedrooms and bathrooms in King County homes.
+
+### ZIP Code Analysis
+Compared average housing prices across ZIP codes to identify geographic differences in home values.
+
+### Price Analysis
+Used PivotTables and visualizations to compare average property prices and identify higher- and lower-priced areas within the dataset.
+
+## 🔎 Key Findings
+- Homes with more bedrooms generally tend to have more bathrooms, although the relationship is not perfectly consistent.
+- Housing prices vary considerably across King County ZIP codes.
+- Certain ZIP codes show substantially higher average home prices than others.
+- Property characteristics and location both appear to contribute to differences in housing prices.
+- Outliers are present in the dataset, including properties with unusually large numbers of bedrooms.
+
+## 📈 Visualizations
+The project includes:
+- Average price by bedroom count
+- Average price by ZIP code
+- Bedroom vs. bathroom scatter plot
+- PivotTable-based housing summaries
 
 ## 📁 Project File
 `King_County_Housing_Analysis.xlsx`
 
-The workbook contains the housing dataset and Excel-based analysis.
+The Excel workbook contains the dataset, PivotTables, calculations, charts, and analysis used in this project.
 
 ## 🚀 Future Improvements
-As I continue developing my data science skills, I plan to expand this project using Python, Pandas, data visualization libraries, and machine learning techniques.
+Future versions of this project could use Python, Pandas, Matplotlib, and machine learning to perform deeper statistical analysis and build a model for predicting home prices.
 
 ## 👤 Author
 **Azeen Uddin**  
